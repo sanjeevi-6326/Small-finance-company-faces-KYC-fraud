@@ -1,0 +1,24 @@
+Loans: 600   flagged for review: 33 (5.5%)   high risk: 2
+Planted fraud: 24   caught: 24   recall 100%   precision 73%
+Missed: none
+
+Top 8 flags:
+  L0296  B02  score 50  Loan is more than 75% of gold value (+20); Loan is more than 85% of gold value (+10); Submitted outside 8am to 8pm (+10); Large loan on paper KYC only (+10); 
+  L0471  B01  score 50  Loan is more than 75% of gold value (+20); Loan is more than 85% of gold value (+10); Submitted outside 8am to 8pm (+10); Large loan on paper KYC only (+10); 
+  L0012  B11  score 40  Same document file used by more than one customer (+40); 
+  L0268  B02  score 40  Loan is more than 75% of gold value (+20); Loan is more than 85% of gold value (+10); Submitted outside 8am to 8pm (+10); 
+  L0040  B06  score 40  Loan is more than 75% of gold value (+20); Loan is more than 85% of gold value (+10); Submitted outside 8am to 8pm (+10); 
+  L0299  B12  score 40  Same document file used by more than one customer (+40); 
+  L0454  B01  score 40  Same document file used by more than one customer (+40); 
+  L0386  B04  score 40  Same document file used by more than one customer (+40); 
+
+Rule hits:
+   10  Same document file used by more than one customer
+    8  Same phone number used by different customers
+   22  Same address used by different customers
+    6  Document was saved by photo-editing software
+    5  Loan is more than 75% of gold value
+    5  Loan is more than 85% of gold value
+   13  Submitted outside 8am to 8pm
+    8  New loan less than 30 days after the previous one
+   43  Large loan on paper KYC only
